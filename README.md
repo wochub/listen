@@ -2,10 +2,10 @@
   <img src="assets/listen-history-banner.png" alt="Listen for Windows. Spotify listening history and daily activity." width="960">
 </p>
 
-Listen tracks your Spotify listening on Windows. See how much you listen, revisit your favorite songs and artists, and follow your daily activity. Your listening history is stored locally.
+Listen tracks Spotify listening on Windows. See listening time, revisit favorite songs and artists, and follow daily activity. Listening history is stored locally.
 
 <p align="center">
-  <a href="https://github.com/wochub/listen/releases/download/v1.5.0/Listen-Setup-1.5.0.exe"><strong>↓ Download for Windows</strong></a>
+  <a href="https://github.com/wochub/listen/releases/download/v1.5.1/Listen-Setup-1.5.1.exe"><strong>↓ Download for Windows</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wochub/listen/releases/latest">Release notes</a>
 </p>
@@ -28,9 +28,9 @@ Listen tracks your Spotify listening on Windows. See how much you listen, revisi
 <details>
   <summary>Sound controls and visualizer</summary>
 
-Listen also includes a ten-band equalizer and audio effects. Adjust your sound in the Sound tab and see the live visualizer while music plays.
+Listen also includes a ten-band equalizer and audio effects. Adjust sound in the Sound tab and see the live visualizer while music plays. **Turn sound engine off/on** stops or starts processing and restores Spotify's normal output when off.
 
-  <img src="assets/sound.png" alt="Listen 1.5.0 Sound tab with equalizer, effects and visualizer" width="820">
+  <img src="assets/sound.png" alt="Listen 1.5.1 Sound tab with equalizer, effects and visualizer" width="820">
 </details>
 
 <details>
@@ -39,7 +39,7 @@ Listen also includes a ten-band equalizer and audio effects. Adjust your sound i
   <img src="assets/update.png" alt="Listen update prompt with a sample release" width="520">
 </details>
 
-Screenshots use example data. The Sound screenshot shows Listen 1.5.0. The other screenshots show earlier Listen versions.
+Screenshots show Listen 1.5.1 with example listening data. The update popup shows an example future release.
 
 ## Get started
 
