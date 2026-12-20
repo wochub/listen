@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/listen-banner.png" alt="Listen for Windows. Spotify listening history and daily activity." width="960">
+  <img src="assets/listen-history-banner.png" alt="Listen for Windows. Spotify listening history and daily activity." width="960">
 </p>
 
 Listen tracks your Spotify listening on Windows. See how much you listen, revisit your favorite songs and artists, and follow your daily activity. Your listening history is stored locally.
